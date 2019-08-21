@@ -12,3 +12,5 @@ b
 [[https://www.mediawiki.org/wiki/Localisation|Localisation]]
 c
 [[Localisation|https://www.mediawiki.org/wiki/Localisation]]
+d
+[[https://google.com|Localisation]]
