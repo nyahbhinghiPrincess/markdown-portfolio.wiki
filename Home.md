@@ -8,11 +8,15 @@ With MediaWiki syntax, the link syntax is [[Link Text|nameofwikipage]]."
 
 a
 [Happy Days](https://google.com)
+
+
 b - this one does not [[Link Text|nameofwikipage]]
 
 [[https://www.mediawiki.org/wiki/Localisation|Localisation]]
+
 c - this one works [[nameofwikipage|Link Text]]
 
 [[Localisation|https://www.mediawiki.org/wiki/Localisation]]
+
 d
 [[https://google.com|Localisation]]
